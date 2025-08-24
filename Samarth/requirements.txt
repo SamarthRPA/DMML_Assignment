@@ -1,0 +1,19 @@
+# Data analysis & ML
+pandas
+numpy
+requests
+matplotlib
+scikit-learn
+imbalanced-learn
+reportlab
+python-dotenv
+pyarrow
+
+# AWS SDK
+boto3
+botocore
+
+# Airflow providers
+apache-airflow-providers-amazon
+apache-airflow-providers-postgres
+apache-airflow-providers-sqlite

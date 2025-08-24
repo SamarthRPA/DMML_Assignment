@@ -1,0 +1,24 @@
+Rebuild your Docker image:
+
+docker compose build --no-cache
+docker compose up airflow-init
+
+
+If everything installs successfully, proceed with:
+
+docker compose up -d
+
+Next step 
+
+Now you can bring up the webserver and scheduler:
+
+docker compose up -d airflow-webserver airflow-scheduler
+
+
+Then visit Airflow at 👉 http://localhost:8080
+
+Login with:
+
+username: airflow
+
+password: airflow

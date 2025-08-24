@@ -1,0 +1,14 @@
+project_root/
+│
+├─ data/
+│  ├─ raw/
+│  ├─ processed/
+│  ├─ feature_store/
+│  ├─ models/
+│  └─ reports/
+├─ dags/
+├─ scripts/
+├─ logs/
+├─ Dockerfile
+├─ docker-compose.yml
+└─ utils.py

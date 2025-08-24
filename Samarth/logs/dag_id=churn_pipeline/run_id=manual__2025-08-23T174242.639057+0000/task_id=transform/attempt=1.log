@@ -1,0 +1,22 @@
+[2025-08-23T17:43:09.822+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-08-23T17:43:09.923+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: churn_pipeline.transform manual__2025-08-23T17:42:42.639057+00:00 [queued]>
+[2025-08-23T17:43:09.942+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: churn_pipeline.transform manual__2025-08-23T17:42:42.639057+00:00 [queued]>
+[2025-08-23T17:43:09.944+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-08-23T17:43:09.972+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): transform> on 2025-08-23 17:42:42.639057+00:00
+[2025-08-23T17:43:09.994+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'churn_pipeline', 'transform', 'manual__2025-08-23T17:42:42.639057+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/data_pipeline.py', '--cfg-path', '/tmp/tmp_1q9jfzq']
+[2025-08-23T17:43:09.999+0000] {standard_task_runner.py:91} INFO - Job 15: Subtask transform
+[2025-08-23T17:43:09.999+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=211) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-08-23T17:43:10.001+0000] {standard_task_runner.py:63} INFO - Started process 212 to run task
+[2025-08-23T17:43:10.110+0000] {task_command.py:426} INFO - Running <TaskInstance: churn_pipeline.transform manual__2025-08-23T17:42:42.639057+00:00 [running]> on host 6bd858dd48d7
+[2025-08-23T17:43:10.267+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='churn_pipeline' AIRFLOW_CTX_TASK_ID='transform' AIRFLOW_CTX_EXECUTION_DATE='2025-08-23T17:42:42.639057+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-08-23T17:42:42.639057+00:00'
+[2025-08-23T17:43:10.269+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-08-23T17:43:10.291+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-08-23T17:43:10.293+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/*** && python /opt/***/scripts/transform.py']
+[2025-08-23T17:43:10.314+0000] {subprocess.py:86} INFO - Output:
+[2025-08-23T17:43:12.928+0000] {subprocess.py:93} INFO - Wrote 7043 rows to SQLite feature store → ./data/feature_store/churn_features.db (table: features)
+[2025-08-23T17:43:13.197+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-08-23T17:43:13.200+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-08-23T17:43:13.283+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=churn_pipeline, task_id=transform, run_id=manual__2025-08-23T17:42:42.639057+00:00, execution_date=20250823T174242, start_date=20250823T174309, end_date=20250823T174313
+[2025-08-23T17:43:13.399+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-08-23T17:43:13.501+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-08-23T17:43:13.511+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

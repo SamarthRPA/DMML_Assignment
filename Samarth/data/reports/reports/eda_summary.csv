@@ -1,0 +1,12 @@
+,customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+count,120,120,120.0,120,120,120.0,120,120,120,120,120,120,120,120,120,120,120,120,120.0,120.0,120
+unique,120,2,,2,2,,2,3,3,3,3,3,3,3,3,3,2,4,,,2
+top,2OHUSWKKX9,Female,,Yes,No,,No,No,DSL,No,Yes,Yes,No internet service,Yes,No,Two year,Yes,Credit card (automatic),,,No
+freq,1,62,,62,62,,67,44,44,46,50,40,46,51,44,45,62,35,,,78
+mean,,,0.1,,,32.625,,,,,,,,,,,,,66.13208333333333,2181.4250496260074,
+std,,,0.30125786715206027,,,20.84559583092358,,,,,,,,,,,,,26.16900893034275,1739.8904627843501,
+min,,,0.0,,,0.0,,,,,,,,,,,,,18.58,0.0,
+25%,,,0.0,,,15.75,,,,,,,,,,,,,47.28,819.4489920836957,
+50%,,,0.0,,,30.5,,,,,,,,,,,,,68.045,1721.704923885286,
+75%,,,0.0,,,50.25,,,,,,,,,,,,,85.4025,3402.6400619116193,
+max,,,1.0,,,69.0,,,,,,,,,,,,,119.32,7891.00410900834,
